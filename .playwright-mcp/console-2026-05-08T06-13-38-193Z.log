@@ -1,0 +1,39 @@
+[    1663ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://typesquare.com/3/tsst/script/ja/typesquare.js?6440b94cf8644de2aae6563fac1e02e5:0
+[    3446ms] TypeError: window.navigation.addEventListener is not a function
+    at <anonymous>:127:21
+    at Ua.init (https://booster.reproio.com/assets/js/client?token=1f52d4d5-dc37-4754-adf7-c74a1e3f0963:8:27496)
+[    3447ms] Uncaught [object Object]
+    at error (https://www.googletagmanager.com/gtm.js?id=GTM-TZV2GZ9:238:503)
+    at <anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TZV2GZ9:247:160)
+    at init (https://booster.reproio.com/assets/js/client?token=1f52d4d5-dc37-4754-adf7-c74a1e3f0963:7:27495)
+[    8160ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://hornet.bsveri.com/pLa4Pm9/tags?auctionId=14c5ddc679de40369e23bc5421bde31cvabro:0
+[    9969ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://hornet.bsveri.com/pLa4Pm9/tags?auctionId=14c5ddc679de40369e23bc5421bde31cvabro:0
+[   11248ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://hornet.bsveri.com/pLa4Pm9/tags?auctionId=14c5ddc679de40369e23bc5421bde31cvabro:0
+[   12523ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://hornet.bsveri.com/pLa4Pm9/tags?auctionId=14c5ddc679de40369e23bc5421bde31cvabro:0
+[   13070ms] [ERROR] セグメント条件のjavascriptコードが正しくありません. id: 25379 @ https://library.mattrz-cx.com/index.js:62
+[   13071ms] [ERROR] ReferenceError: jQuery is not defined
+    at eval (eval at <anonymous> (https://library.mattrz-cx.com/index.js:63:263969), <anonymous>:4:15)
+    at https://library.mattrz-cx.com/index.js:63:264026
+    at Array.forEach (<anonymous>)
+    at https://library.mattrz-cx.com/index.js:63:262448
+    at Array.forEach (<anonymous>)
+    at $c (https://library.mattrz-cx.com/index.js:63:262376)
+    at https://library.mattrz-cx.com/index.js:1042:149782
+    at async sy (https://library.mattrz-cx.com/index.js:1042:147700)
+    at async window.MattrzCxLibrary.exec (https://library.mattrz-cx.com/index.js:1042:219265) @ https://library.mattrz-cx.com/index.js:62
+[  406693ms] [LOG] Cached At: 2026-05-07T02:55:59+00:00 @ https://www.shipsltd.co.jp/pages/sp_50th_anniversary_items.aspx:2
+[  407020ms] Transition was skipped
+[  407636ms] [ERROR] Failed to load resource: the server responded with a status of 403 () @ https://typesquare.com/3/tsst/script/ja/typesquare.js?6440b94cf8644de2aae6563fac1e02e5:0
+[  408296ms] [LOG] Booster Loading POC1 is running @ :148
+[  412461ms] [ERROR] Failed to load resource: the server responded with a status of 500 () @ https://hornet.bsveri.com/pLa4Pm9/tags?auctionId=14c5ddc679de40369e23bc5421bde31chq38k:0
+[  414941ms] [ERROR] セグメント条件のjavascriptコードが正しくありません. id: 25379 @ https://library.mattrz-cx.com/index.js:62
+[  414941ms] [ERROR] ReferenceError: jQuery is not defined
+    at eval (eval at <anonymous> (https://library.mattrz-cx.com/index.js:63:263969), <anonymous>:4:15)
+    at https://library.mattrz-cx.com/index.js:63:264026
+    at Array.forEach (<anonymous>)
+    at https://library.mattrz-cx.com/index.js:63:262448
+    at Array.forEach (<anonymous>)
+    at $c (https://library.mattrz-cx.com/index.js:63:262376)
+    at https://library.mattrz-cx.com/index.js:1042:149782
+    at async sy (https://library.mattrz-cx.com/index.js:1042:147700)
+    at async window.MattrzCxLibrary.exec (https://library.mattrz-cx.com/index.js:1042:219265) @ https://library.mattrz-cx.com/index.js:62

@@ -1,0 +1,219 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - heading [level=2] [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: /pages/sp_50th_anniversary.aspx
+    - heading "SHIPS" [level=1] [ref=e7]:
+      - link "SHIPS" [ref=e8] [cursor=pointer]:
+        - /url: https://www.shipsltd.co.jp/
+        - img "SHIPS" [ref=e9]
+    - navigation [ref=e10]:
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "CRAFTMAN.SHIPS" [ref=e13] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary.aspx
+            - img "CRAFTMAN.SHIPS" [ref=e14]
+        - listitem [ref=e16]:
+          - link "LIMITED ITEMS" [ref=e17] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary_items.aspx
+            - img "LIMITED ITEMS" [ref=e18]
+        - listitem [ref=e19]:
+          - link "STATEMENT" [ref=e20] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary_statement.aspx
+            - img "STATEMENT" [ref=e21]
+        - generic [ref=e22]:
+          - listitem [ref=e23]:
+            - link "HISTORY" [ref=e24] [cursor=pointer]:
+              - /url: https://www.shipsltd.co.jp/pages/sp_50th_anniversary_history.aspx
+              - img "HISTORY" [ref=e25]
+          - listitem [ref=e26]:
+            - link "HOUSE OF TARTAN" [ref=e27] [cursor=pointer]:
+              - /url: https://www.shipsltd.co.jp/pages/sp_50th_anniversary_tartan.aspx
+              - img "HOUSE OF TARTAN" [ref=e28]
+  - generic:
+    - generic:
+      - generic:
+        - img
+    - generic:
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+  - generic [ref=e32]:
+    - article [ref=e33]:
+      - img [ref=e35]
+    - article [ref=e37]:
+      - generic [ref=e38] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e40]:
+          - paragraph [ref=e41]
+          - paragraph [ref=e42]
+      - generic [ref=e48]:
+        - link [ref=e49] [cursor=pointer]:
+          - /url: /pages/sp_50th_anniversary_statement.aspx
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e50]:
+          - paragraph [ref=e52]
+          - img [ref=e53]
+      - generic [ref=e55] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e56]:
+          - generic [ref=e57]:
+            - paragraph [ref=e58]
+            - paragraph [ref=e59]
+          - generic:
+            - generic:
+              - img
+      - generic [ref=e63] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e65]:
+          - paragraph [ref=e66]
+          - paragraph [ref=e67]
+      - generic [ref=e73] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e75]:
+          - paragraph [ref=e76]
+          - paragraph [ref=e77]
+      - generic [ref=e83] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e85]:
+          - paragraph [ref=e86]
+          - paragraph [ref=e87]
+      - generic [ref=e91] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e93]:
+          - paragraph [ref=e94]
+          - paragraph [ref=e95]
+      - generic [ref=e99]:
+        - link [ref=e100] [cursor=pointer]:
+          - /url: "#"
+        - list:
+          - listitem
+          - listitem
+        - img [ref=e102]
+      - generic [ref=e104] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e106]:
+          - paragraph [ref=e107]
+          - paragraph [ref=e108]
+      - generic [ref=e114] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e116]:
+          - paragraph [ref=e117]
+          - paragraph [ref=e118]
+      - generic [ref=e125] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e127]:
+          - paragraph [ref=e128]
+          - paragraph [ref=e129]
+    - article [ref=e136]:
+      - generic [ref=e137]:
+        - link [ref=e138] [cursor=pointer]:
+          - /url: /pages/sp_50th_anniversary_items.aspx
+        - img [ref=e140]
+      - list [ref=e143]:
+        - listitem [ref=e144]:
+          - link [ref=e145] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary_items.aspx#ALL
+        - listitem [ref=e149]:
+          - link [ref=e150] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary_items.aspx#MEN
+        - listitem [ref=e154]:
+          - link [ref=e155] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary_items.aspx#WOMEN
+        - listitem [ref=e159]:
+          - link [ref=e160] [cursor=pointer]:
+            - /url: /pages/sp_50th_anniversary_items.aspx#KIDS
+    - contentinfo [ref=e164]:
+      - navigation [ref=e166]:
+        - list [ref=e167]:
+          - listitem [ref=e168]:
+            - link "CRAFTMAN.SHIPS" [ref=e169] [cursor=pointer]:
+              - /url: /pages/sp_50th_anniversary.aspx
+              - img "CRAFTMAN.SHIPS" [ref=e170]
+          - listitem [ref=e172]:
+            - link "LIMITED ITEMS" [ref=e173] [cursor=pointer]:
+              - /url: /pages/sp_50th_anniversary_items.aspx
+              - img "LIMITED ITEMS" [ref=e174]
+          - listitem [ref=e175]:
+            - link "STATEMENT" [ref=e176] [cursor=pointer]:
+              - /url: /pages/sp_50th_anniversary_statement.aspx
+              - img "STATEMENT" [ref=e177]
+          - generic [ref=e178]:
+            - listitem [ref=e179]:
+              - link "HISTORY" [ref=e180] [cursor=pointer]:
+                - /url: /pages/sp_50th_anniversary_history.aspx
+                - img "HISTORY" [ref=e181]
+            - listitem [ref=e182]:
+              - link "HOUSE OF TARTAN" [ref=e183] [cursor=pointer]:
+                - /url: https://www.shipsltd.co.jp/pages/sp_50th_anniversary_tartan.aspx
+                - img "HOUSE OF TARTAN" [ref=e184]
+      - generic [ref=e185]:
+        - heading "FRIEND.SHIPS" [level=2] [ref=e186]:
+          - img "FRIEND.SHIPS" [ref=e187]
+        - list [ref=e189]:
+          - listitem [ref=e190]
+          - listitem [ref=e191]
+          - listitem [ref=e192]
+          - listitem [ref=e193]
+          - listitem [ref=e194]
+          - listitem [ref=e195]
+          - listitem [ref=e196]
+          - listitem [ref=e197]
+          - listitem [ref=e198]
+          - listitem [ref=e199]
+          - listitem [ref=e200]
+          - listitem [ref=e201]
+          - listitem [ref=e202]
+          - listitem [ref=e203]
+          - listitem [ref=e204]
+          - listitem [ref=e205]
+          - listitem [ref=e206]
+          - listitem [ref=e207]
+          - listitem [ref=e208]
+          - listitem [ref=e209]
+          - listitem [ref=e210]
+          - listitem [ref=e211]
+          - listitem [ref=e212]
+          - listitem [ref=e213]
+      - img [ref=e217]

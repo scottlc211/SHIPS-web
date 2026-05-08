@@ -1,0 +1,182 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - heading [level=2] [ref=e5]:
+      - link [ref=e6] [cursor=pointer]:
+        - /url: "#"
+    - heading "SHIPS" [level=1] [ref=e7]:
+      - link "SHIPS" [ref=e8] [cursor=pointer]:
+        - /url: "#"
+        - img "SHIPS" [ref=e9]
+    - navigation [ref=e10]:
+      - list [ref=e11]:
+        - listitem [ref=e12]:
+          - link "CRAFTMAN.SHIPS" [ref=e13] [cursor=pointer]:
+            - /url: "#"
+            - img "CRAFTMAN.SHIPS" [ref=e14]
+        - listitem [ref=e16]:
+          - link "LIMITED ITEMS" [ref=e17] [cursor=pointer]:
+            - /url: "#items"
+            - img "LIMITED ITEMS" [ref=e18]
+        - listitem [ref=e19]:
+          - link "STATEMENT" [ref=e20] [cursor=pointer]:
+            - /url: "#statement"
+            - img "STATEMENT" [ref=e21]
+  - generic:
+    - generic:
+      - generic:
+        - img
+    - generic:
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+      - generic:
+        - generic:
+          - list:
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+            - listitem:
+              - img
+  - generic [ref=e22]:
+    - article [ref=e23]:
+      - img [ref=e25]
+    - article [ref=e27]:
+      - generic [ref=e28] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e30]:
+          - paragraph [ref=e31]
+          - paragraph [ref=e32]
+      - generic [ref=e38]:
+        - link [ref=e39] [cursor=pointer]:
+          - /url: "#statement"
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e40]:
+          - paragraph [ref=e42]
+          - img [ref=e43]
+      - generic [ref=e45] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e46]:
+          - generic [ref=e47]:
+            - paragraph [ref=e48]
+            - paragraph [ref=e49]
+          - img [ref=e55]
+      - generic [ref=e57] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e59]:
+          - paragraph [ref=e60]
+          - paragraph [ref=e61]
+      - generic [ref=e67] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e69]:
+          - paragraph [ref=e70]
+          - paragraph [ref=e71]
+      - generic [ref=e77] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e79]:
+          - paragraph [ref=e80]
+          - paragraph [ref=e81]
+      - generic [ref=e85] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e87]:
+          - paragraph [ref=e88]
+          - paragraph [ref=e89]
+      - generic [ref=e93]:
+        - link [ref=e94] [cursor=pointer]:
+          - /url: "#"
+        - list:
+          - listitem
+          - listitem
+        - img [ref=e96]
+      - generic [ref=e98] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+          - listitem
+        - generic [ref=e100]:
+          - paragraph [ref=e101]
+          - paragraph [ref=e102]
+      - generic [ref=e108] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e110]:
+          - paragraph [ref=e111]
+          - paragraph [ref=e112]
+      - generic [ref=e119] [cursor=pointer]:
+        - list:
+          - listitem
+          - listitem
+        - generic [ref=e121]:
+          - paragraph [ref=e122]
+          - paragraph [ref=e123]
+    - article [ref=e130]:
+      - generic [ref=e131]:
+        - link [ref=e132] [cursor=pointer]:
+          - /url: "#items"
+        - img [ref=e134]
+      - list [ref=e137]:
+        - listitem [ref=e138]:
+          - link [ref=e139] [cursor=pointer]:
+            - /url: "#items"
+        - listitem [ref=e143]:
+          - link [ref=e144] [cursor=pointer]:
+            - /url: "#items"
+        - listitem [ref=e148]:
+          - link [ref=e149] [cursor=pointer]:
+            - /url: "#items"
+        - listitem [ref=e153]:
+          - link [ref=e154] [cursor=pointer]:
+            - /url: "#items"

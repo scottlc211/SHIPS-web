@@ -1,0 +1,136 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - link "回到顶部" [ref=e3] [cursor=pointer]:
+      - /url: "#hero"
+      - generic [ref=e4]: "50"
+      - generic [ref=e5]:
+        - text: years
+        - text: craft
+    - link "INTREST" [ref=e6] [cursor=pointer]:
+      - /url: "#hero"
+    - button "MENU" [ref=e7] [cursor=pointer]
+  - main [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e10]:
+        - paragraph [ref=e11]: Anniversary edition / crafted editorial
+        - heading "CRAFTED. THREADS" [level=1] [ref=e12]:
+          - text: CRAFTED.
+          - text: THREADS
+        - generic [ref=e13]:
+          - paragraph [ref=e14]: 我们不追求逐像素复刻，而是提炼出这类专题页最迷人的部分：布面质感、线稿叙事、 留白节奏、刺绣感标题，以及一边滚动一边展开的品牌故事。
+          - paragraph [ref=e15]: 让页面像一块被慢慢摊开的织物，先讲态度，再讲人与物，最后把商品自然地带出来。
+        - generic [ref=e16]:
+          - link "Explore items" [ref=e17] [cursor=pointer]:
+            - /url: "#items"
+          - button "Play mood film" [ref=e18] [cursor=pointer]
+      - complementary [ref=e19]:
+        - paragraph [ref=e20]: Direction
+        - paragraph [ref=e21]: 织物肌理 / 海军蓝墨线 / 大量留白 / 杂志式叙事 / 柔和动画
+    - generic [ref=e22]:
+      - generic [ref=e23]:
+        - paragraph [ref=e24]: Statement
+        - heading "STAY BLUE." [level=2] [ref=e25]
+      - generic [ref=e26]:
+        - article [ref=e27]:
+          - paragraph [ref=e28]: "01"
+          - heading "做慢一点，也要把质感讲清楚。" [level=3] [ref=e29]
+          - paragraph [ref=e30]: 一张专题页不一定靠复杂技术取胜。真正拉开差距的，是颜色的克制、间距的呼吸、 和每一段内容出现时的分寸感。
+        - article [ref=e31]:
+          - paragraph [ref=e32]: "02"
+          - heading "让图形像线，被缝在页面上。" [level=3] [ref=e33]
+          - paragraph [ref=e34]: 标题、边框、引导线、按钮轮廓都保持同一笔触，整个页面才会形成统一的“刺绣感”。
+        - article [ref=e35]:
+          - paragraph [ref=e36]: "03"
+          - heading "内容是顺着滚动被看见的。" [level=3] [ref=e37]
+          - paragraph [ref=e38]: 首屏给气氛，中段给故事，后段给商品。用户不是在点一个商城，而是在读一篇被设计过的长文。
+    - generic [ref=e39]:
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: Mood film
+        - heading "把海浪与线稿，缝成一段短片。" [level=2] [ref=e42]
+      - button "Movie CRAFTED THREADS / keep moving PLAY" [ref=e43] [cursor=pointer]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: Movie
+          - strong [ref=e46]: CRAFTED THREADS / keep moving
+        - generic [ref=e51]: PLAY
+    - generic [ref=e52]:
+      - generic [ref=e53]:
+        - paragraph [ref=e54]: History
+        - heading "PEOPLE & OBJECTS" [level=2] [ref=e55]
+      - generic [ref=e56]:
+        - article [ref=e57]:
+          - generic [ref=e58]: "5"
+          - paragraph [ref=e59]: 条被重复推敲的视觉规则，决定了页面像不像“同一块布面上的故事”。
+        - article [ref=e60]:
+          - paragraph [ref=e62]: “故事要先于商品出现，商品才会更像纪念品，而不是库存。”
+        - article [ref=e63]:
+          - paragraph [ref=e65]: “线是引导视线的，不是装饰。它让留白真正流动起来。”
+        - article [ref=e66]:
+          - paragraph [ref=e67]: 还没有地图的地方，也值得继续走。
+        - article [ref=e69]:
+          - paragraph [ref=e71]: “把动画放慢一点，页面反而更高级。”
+    - generic [ref=e72]:
+      - generic [ref=e73]:
+        - paragraph [ref=e74]: Limited Items
+        - heading "SELECTED PIECES" [level=2] [ref=e75]
+      - tablist "商品分类" [ref=e76]:
+        - button "ALL" [ref=e77] [cursor=pointer]
+        - button "MEN" [ref=e78] [cursor=pointer]
+        - button "WOMEN" [ref=e79] [cursor=pointer]
+        - button "KIDS" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - button "查看 Oblada" [ref=e82] [cursor=pointer]:
+          - generic [ref=e83]: WOMEN
+          - generic [ref=e86]:
+            - strong [ref=e87]: Oblada
+            - generic [ref=e88]: VIEW
+        - button "查看 Manipuri" [ref=e89] [cursor=pointer]:
+          - generic [ref=e90]: WOMEN
+          - generic [ref=e93]:
+            - strong [ref=e94]: Manipuri
+            - generic [ref=e95]: VIEW
+        - button "查看 Intrest Atelier" [ref=e96] [cursor=pointer]:
+          - generic [ref=e97]: MEN
+          - generic [ref=e100]:
+            - strong [ref=e101]: Intrest Atelier
+            - generic [ref=e102]: VIEW
+        - button "查看 Tide Lab" [ref=e103] [cursor=pointer]:
+          - generic [ref=e104]: MEN
+          - generic [ref=e107]:
+            - strong [ref=e108]: Tide Lab
+            - generic [ref=e109]: VIEW
+        - button "查看 Harbor Club" [ref=e110] [cursor=pointer]:
+          - generic [ref=e111]: KIDS
+          - generic [ref=e114]:
+            - strong [ref=e115]: Harbor Club
+            - generic [ref=e116]: VIEW
+        - button "查看 North Line" [ref=e117] [cursor=pointer]:
+          - generic [ref=e118]: MEN
+          - generic [ref=e121]:
+            - strong [ref=e122]: North Line
+            - generic [ref=e123]: VIEW
+        - button "查看 Blue Letter" [ref=e124] [cursor=pointer]:
+          - generic [ref=e125]: WOMEN
+          - generic [ref=e128]:
+            - strong [ref=e129]: Blue Letter
+            - generic [ref=e130]: VIEW
+        - button "查看 Deck House" [ref=e131] [cursor=pointer]:
+          - generic [ref=e132]: KIDS
+          - generic [ref=e135]:
+            - strong [ref=e136]: Deck House
+            - generic [ref=e137]: VIEW
+    - generic [ref=e139]:
+      - generic [ref=e140]:
+        - paragraph [ref=e141]: House of Thread
+        - heading "FRIEND. INTREST" [level=2] [ref=e142]
+        - paragraph [ref=e143]: 页面最后一段，应该像把布卷慢慢收起：语气更沉、更密，颜色更深，给整张专题页一个真正的收尾。
+      - generic [ref=e144]:
+        - paragraph [ref=e145]: 从首屏到商品，每一处边框、按钮和线稿都沿用同一套视觉语言。即使素材不同，气质也能统一。
+        - paragraph [ref=e146]: 这也是后续继续扩展子页面时最重要的基础：先有系统，再有更多内容。
+  - contentinfo [ref=e147]:
+    - generic [ref=e148]:
+      - generic [ref=e149]: CRAFTED THREADS / ANNIVERSARY EDITORIAL / INTREST WEB /
+      - generic [ref=e150]: CRAFTED THREADS / ANNIVERSARY EDITORIAL / INTREST WEB /
+    - generic [ref=e151]:
+      - paragraph [ref=e152]: Designed as a premium long-form landing page practice.
+      - link "Back to top" [ref=e153] [cursor=pointer]:
+        - /url: "#hero"
